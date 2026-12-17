@@ -26,7 +26,7 @@ I built an intrusion detection system for an industrial environment at **OCP**, 
 
 ### 🟥 TryHackMe · [@GLORP](https://tryhackme.com/p/GLORP)
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/GLORP.png)](https://tryhackme.com/p/GLORP)
+[![TryHackMe]](https://tryhackme.com/p/GLORP)
 
 | Focus | Rooms |
 |---|---|
