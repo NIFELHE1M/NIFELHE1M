@@ -69,7 +69,6 @@ I built an intrusion detection system for an industrial environment at **OCP**, 
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Incident Response](https://img.shields.io/badge/Incident_Response-B22222?style=flat-square)
-![Malware Analysis](https://img.shields.io/badge/Malware_Analysis-8B0000?style=flat-square)
 
 **Development & Infrastructure**
 
