@@ -22,8 +22,20 @@ I built an intrusion detection system for an industrial environment at **OCP**, 
 
 - 🏆 **53rd place, DGSSI CTF 2025**
 - ⚔️ Capture The Flag competitor
-- 🟩 Actively training on **Hack The Box**
-- 🟥 Actively training on **TryHackMe**
+- 🟩 Actively on **Hack The Box**
+
+### 🟥 TryHackMe · [@GLORP](https://tryhackme.com/p/GLORP)
+
+[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/GLORP.png)](https://tryhackme.com/p/GLORP)
+
+| Focus | Rooms |
+|---|---|
+| 🛡️ Defensive | Splunk Basics · Phishing: Merry Clickmas |
+| 🕵️ OSINT | OhSINT |
+| 💥 Exploitation | Basic Pentesting · Agent Sudo · RootMe · Simple CTF · Overpass · tomghost |
+| 🤖 AI & Security | AI in Security |
+
+📝 Method-level write-ups: **[tryhackme-writeups](https://github.com/NIFELHE1M/tryhackme-writeups)**
 
 ## 🔬 Featured Work
 
