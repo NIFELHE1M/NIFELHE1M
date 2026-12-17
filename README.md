@@ -35,7 +35,7 @@ I built an intrusion detection system for an industrial environment at **OCP**, 
 | 💥 Exploitation | Basic Pentesting · Agent Sudo · RootMe · Simple CTF · Overpass · tomghost |
 | 🤖 AI & Security | AI in Security |
 
-📝 Method-level write-ups: **[tryhackme-writeups](https://github.com/NIFELHE1M/tryhackme-writeups)**
+
 
 ## 🔬 Featured Work
 
