@@ -55,9 +55,7 @@ Final-year **IT Security and Digital Trust** engineering student at **ENSA Agadi
 
 
 ### 🎮 Side project: Monster Jumper
-My first game, written in C. 
-` `
-[![Repo](https://img.shields.io/badge/View_repository-Monster--Jumper-181717?style=for-the-badge&logo=github)](https://github.com/NIFELHE1M/Monster-jumper)
+My first game, written in C. [![Repo](https://img.shields.io/badge/View_repository-Monster--Jumper-181717?style=for-the-badge&logo=github)](https://github.com/NIFELHE1M/Monster-jumper)
 
 ➡️ **[All repositories](https://github.com/NIFELHE1M?tab=repositories)**
 
