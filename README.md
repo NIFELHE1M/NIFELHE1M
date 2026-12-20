@@ -76,7 +76,7 @@ My first game, written in C. [View repository](https://github.com/NIFELHE1M/Mons
 | 🤖 AI & Security | AI in Security |
 
 ### 💣 Some of my Tryhackme Lab Write-ups
-[![Repo](https://img.shields.io/badge/View_repository-Offens--Sec--Writeups-181717?style=for-the-badge&logo=github)](https://github.com/NIFELHE1M/Offens-Sec-Writeups)
+[![Repo](https://img.shields.io/badge/View_repository-Offens--Sec--Writeups-181717?style=for-the-badge&logo=github)](https://github.com/NIFELHE1M/my-tryhackme-writeups)
 ---
 
 ## 🧰 Arsenal
